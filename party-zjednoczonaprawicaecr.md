@@ -10,15 +10,23 @@ Last result: **0.0%** (General Election of 9 June 2024)
 
 | Period     | Polling firm/Commissioner(s) | Median | 80% Confidence Interval | 90% Confidence Interval | 95% Confidence Interval | 99% Confidence Interval |
 |:----------:|:----------------:|:-----------:|:-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:|
-| N/A | [Poll Average](average.html) | 22.7% | 17.7–27.0% | 17.1–27.7% | 16.6–28.2% | 15.7–29.3% |
+| N/A | [Poll Average](average.html) | 23.4% | 17.3–26.8% | 16.6–27.5% | 16.0–28.0% | 15.1–29.1% |
+| [18–19 November 2026](2026-11-19-InstytutBadańPollster.html) | Instytut Badań Pollster <br> SE.pl | 23.8% | 22.1–25.5% | 21.7–26.0% | 21.2–26.5% | 20.5–27.4% |
+| [13–16 November 2026](2026-11-16-ResearchPartner.html) | Research Partner <br> Ariadna Research Panel | 25.5% | 23.7–27.4% | 23.2–27.9% | 22.8–28.4% | 22.0–29.3% |
+| [6–10 November 2026](2026-11-10-SocialChanges.html) | Social Changes <br> wPolityce.pl and wPolsce24 | 26.1% | 24.5–27.9% | 24.0–28.4% | 23.6–28.8% | 22.8–29.7% |
+| [9–10 November 2026](2026-11-10-InstytutBadańPollster.html) | Instytut Badań Pollster <br> SE.pl | 22.1% | N/A | N/A | N/A | N/A |
+| [6–9 November 2026](2026-11-09-UnitedSurveys.html) | United Surveys <br> WP.pl | 17.2% | 15.7–18.9% | 15.3–19.4% | 14.9–19.9% | 14.2–20.7% |
 | [6–7 November 2026](2026-11-07-IBRiS.html) | IBRiS <br> Rzeczpospolita | 18.0% | 16.5–19.7% | 16.1–20.1% | 15.7–20.5% | 15.0–21.4% |
 | [26 October–5 November 2026](2026-11-05-OGB.html) | OGB | 23.1% | 22.0–24.4% | 21.6–24.7% | 21.3–25.0% | 20.8–25.7% |
+| [2–4 November 2026](2026-11-04-Opinia24.html) | Opinia24 | 21.2% | 19.6–23.0% | 19.1–23.5% | 18.7–24.0% | 18.0–24.8% |
+| [2 November 2026](2026-11-02-UnitedSurveys.html) | United Surveys <br> WP.pl | 20.4% | N/A | N/A | N/A | N/A |
+| [26–27 October 2026](2026-10-27-InstytutBadańPollster.html) | Instytut Badań Pollster <br> SE.pl | 22.4% | 20.7–24.1% | 20.3–24.6% | 19.9–25.0% | 19.2–25.8% |
 | [21–22 October 2026](2026-10-22-Ipsos.html) | Ipsos <br> TVP Info | 26.0% | 24.3–27.8% | 23.8–28.4% | 23.4–28.8% | 22.6–29.7% |
 | [19–21 October 2026](2026-10-21-InstytutBadańPollster.html) | Instytut Badań Pollster | 22.1% | 20.5–23.8% | 20.0–24.3% | 19.6–24.8% | 18.9–25.6% |
 | [18–19 October 2026](2026-10-19-SocialChanges.html) | Social Changes <br> wPolityce.pl and wPolsce24 | 26.4% | 24.7–28.2% | 24.3–28.7% | 23.9–29.1% | 23.1–29.9% |
 | [16–18 October 2026](2026-10-18-UnitedSurveys.html) | United Surveys <br> WP.pl | 18.8% | 17.2–20.5% | 16.8–21.0% | 16.4–21.4% | 15.7–22.3% |
 | [14–16 October 2026](2026-10-16-IBRiS.html) | IBRiS <br> Polsat News | 20.5% | 18.9–22.3% | 18.4–22.8% | 18.0–23.2% | 17.3–24.1% |
-| [1–13 October 2026](2026-10-13-OGB.html) | OGB | 25.0% | 23.8–26.3% | 23.5–26.7% | 23.2–27.0% | 22.6–27.6% |
+| [1–13 October 2026](2026-10-13-OGB.html) | OGB <br> Liberté! | 25.0% | 23.8–26.3% | 23.5–26.7% | 23.2–27.0% | 22.6–27.6% |
 | [5–7 October 2026](2026-10-07-Opinia24.html) | Opinia24 | 18.6% | 17.1–20.4% | 16.6–20.9% | 16.3–21.3% | 15.5–22.1% |
 | [6–7 October 2026](2026-10-07-InstytutBadańPollster.html) | Instytut Badań Pollster <br> SE.pl | 22.6% | N/A | N/A | N/A | N/A |
 | [2–4 October 2026](2026-10-04-UnitedSurveys.html) | United Surveys <br> WP.pl | 19.2% | N/A | N/A | N/A | N/A |
@@ -154,7 +162,7 @@ Last result: **0.0%** (General Election of 9 June 2024)
 | [1–3 September 2025](2025-09-03-Opinia24.html) | Opinia24 | 30.8% | N/A | N/A | N/A | N/A |
 | [28 August–1 September 2025](2025-09-01-UnitedSurveys.html) | United Surveys <br> WP.pl | 32.1% | N/A | N/A | N/A | N/A |
 | [30 August–1 September 2025](2025-09-01-InstytutBadańPollster.html) | Instytut Badań Pollster <br> SE.pl | 31.6% | N/A | N/A | N/A | N/A |
-| [29–30 August 2025](2025-08-30-IBRiS.html) | IBRiS <br> Onet | 30.3% | N/A | N/A | N/A | N/A |
+| [29–30 August 2025](2025-08-30-IBRiS.html) | IBRiS <br> Rzeczpospolita | 31.9% | N/A | N/A | N/A | N/A |
 | [22–25 August 2025](2025-08-25-ResearchPartner.html) | Research Partner | 35.9% | N/A | N/A | N/A | N/A |
 | [13–16 August 2025](2025-08-16-UnitedSurveys.html) | United Surveys <br> SE.pl | 30.2% | N/A | N/A | N/A | N/A |
 | [6–13 August 2025](2025-08-13-OGB.html) | OGB | 30.6% | N/A | N/A | N/A | N/A |
@@ -187,7 +195,7 @@ Last result: **0.0%** (General Election of 9 June 2024)
 | [12–13 May 2025](2025-05-13-IBRiS.html) | IBRiS <br> Onet | 33.4% | N/A | N/A | N/A | N/A |
 | [7–8 May 2025](2025-05-08-InstytutBadańPollster.html) | Instytut Badań Pollster <br> SE.pl | 32.3% | N/A | N/A | N/A | N/A |
 | [7 May 2025](2025-05-07-UnitedSurveys.html) | United Surveys <br> WP.pl | 30.2% | N/A | N/A | N/A | N/A |
-| [6–7 May 2025](2025-05-07-Opinia24.html) | Opinia24 <br> Fakty TVN and TVN24 | 29.1% | N/A | N/A | N/A | N/A |
+| [5–7 May 2025](2025-05-07-Opinia24.html) | Opinia24 <br> Newsweek | 30.1% | N/A | N/A | N/A | N/A |
 | [1–30 April 2025](2025-04-30-Opinia24.html) | Opinia24 <br> Fakty TVN and TVN24 | 27.0% | N/A | N/A | N/A | N/A |
 | [28–29 April 2025](2025-04-29-UnitedSurveys.html) | United Surveys <br> WP.pl | 29.5% | N/A | N/A | N/A | N/A |
 | [28–29 April 2025](2025-04-29-InstytutBadańPollster.html) | Instytut Badań Pollster <br> SE.pl | 31.1% | N/A | N/A | N/A | N/A |
@@ -295,23 +303,23 @@ The following table shows the probability mass function per percentage block of 
 | 10.5–11.5% | 0% | 100% |  |
 | 11.5–12.5% | 0% | 100% |  |
 | 12.5–13.5% | 0% | 100% |  |
-| 13.5–14.5% | 0% | 100% |  |
-| 14.5–15.5% | 0.3% | 100% |  |
-| 15.5–16.5% | 2% | 99.6% |  |
-| 16.5–17.5% | 6% | 98% |  |
-| 17.5–18.5% | 10% | 92% |  |
-| 18.5–19.5% | 9% | 82% |  |
-| 19.5–20.5% | 6% | 73% |  |
-| 20.5–21.5% | 6% | 67% |  |
-| 21.5–22.5% | 9% | 61% |  |
-| 22.5–23.5% | 11% | 52% | Median |
-| 23.5–24.5% | 9% | 41% |  |
-| 24.5–25.5% | 8% | 31% |  |
-| 25.5–26.5% | 10% | 23% |  |
-| 26.5–27.5% | 8% | 14% |  |
-| 27.5–28.5% | 4% | 6% |  |
-| 28.5–29.5% | 1.3% | 2% |  |
-| 29.5–30.5% | 0.3% | 0.3% |  |
+| 13.5–14.5% | 0.2% | 100% |  |
+| 14.5–15.5% | 1.0% | 99.8% |  |
+| 15.5–16.5% | 4% | 98.8% |  |
+| 16.5–17.5% | 7% | 95% |  |
+| 17.5–18.5% | 7% | 88% |  |
+| 18.5–19.5% | 5% | 81% |  |
+| 19.5–20.5% | 4% | 76% |  |
+| 20.5–21.5% | 5% | 72% |  |
+| 21.5–22.5% | 8% | 67% |  |
+| 22.5–23.5% | 11% | 59% | Median |
+| 23.5–24.5% | 12% | 48% |  |
+| 24.5–25.5% | 12% | 36% |  |
+| 25.5–26.5% | 12% | 24% |  |
+| 26.5–27.5% | 8% | 12% |  |
+| 27.5–28.5% | 3% | 5% |  |
+| 28.5–29.5% | 1.0% | 1.2% |  |
+| 29.5–30.5% | 0.2% | 0.2% |  |
 | 30.5–31.5% | 0% | 0% |  |
 
 
@@ -323,15 +331,23 @@ Last result: **0** seats (General Election of 9 June 2024)
 
 | Period     | Polling firm/Commissioner(s) | Median | 80% Confidence Interval | 90% Confidence Interval | 95% Confidence Interval | 99% Confidence Interval |
 |:----------:|:----------------:|:------:|:-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:|
-| N/A | [Poll Average](average.html) | 13 | 10–17 | 10–17 | 10–17 | 9–18 |
+| N/A | [Poll Average](average.html) | 14 | 10–17 | 10–17 | 9–17 | 8–18 |
+| [18–19 November 2026](2026-11-19-InstytutBadańPollster.html) | Instytut Badań Pollster <br> SE.pl | 14 | 13–16 | 13–16 | 13–16 | 12–17 |
+| [13–16 November 2026](2026-11-16-ResearchPartner.html) | Research Partner <br> Ariadna Research Panel | 15 | 15–17 | 15–17 | 14–18 | 13–18 |
+| [6–10 November 2026](2026-11-10-SocialChanges.html) | Social Changes <br> wPolityce.pl and wPolsce24 | 16 | 15–17 | 15–17 | 14–18 | 14–18 |
+| [9–10 November 2026](2026-11-10-InstytutBadańPollster.html) | Instytut Badań Pollster <br> SE.pl |  |  |  |  |  |
+| [6–9 November 2026](2026-11-09-UnitedSurveys.html) | United Surveys <br> WP.pl | 10 | 9–11 | 8–11 | 8–11 | 8–12 |
 | [6–7 November 2026](2026-11-07-IBRiS.html) | IBRiS <br> Rzeczpospolita | 10 | 9–11 | 9–12 | 9–12 | 9–12 |
 | [26 October–5 November 2026](2026-11-05-OGB.html) | OGB | 14 | 13–15 | 13–15 | 13–15 | 13–16 |
+| [2–4 November 2026](2026-11-04-Opinia24.html) | Opinia24 | 13 | 12–14 | 11–15 | 11–15 | 10–15 |
+| [2 November 2026](2026-11-02-UnitedSurveys.html) | United Surveys <br> WP.pl |  |  |  |  |  |
+| [26–27 October 2026](2026-10-27-InstytutBadańPollster.html) | Instytut Badań Pollster <br> SE.pl | 14 | 12–16 | 12–16 | 11–16 | 11–16 |
 | [21–22 October 2026](2026-10-22-Ipsos.html) | Ipsos <br> TVP Info | 16 | 15–18 | 15–18 | 14–18 | 14–19 |
 | [19–21 October 2026](2026-10-21-InstytutBadańPollster.html) | Instytut Badań Pollster | 13 | 12–14 | 12–14 | 12–15 | 11–15 |
 | [18–19 October 2026](2026-10-19-SocialChanges.html) | Social Changes <br> wPolityce.pl and wPolsce24 | 16 | 15–17 | 15–17 | 14–18 | 14–19 |
 | [16–18 October 2026](2026-10-18-UnitedSurveys.html) | United Surveys <br> WP.pl | 11 | 10–11 | 10–12 | 9–12 | 9–12 |
 | [14–16 October 2026](2026-10-16-IBRiS.html) | IBRiS <br> Polsat News | 12 | 11–13 | 10–13 | 10–13 | 10–13 |
-| [1–13 October 2026](2026-10-13-OGB.html) | OGB | 15 | 14–16 | 14–16 | 14–17 | 13–17 |
+| [1–13 October 2026](2026-10-13-OGB.html) | OGB <br> Liberté! | 15 | 14–16 | 14–16 | 14–17 | 13–17 |
 | [5–7 October 2026](2026-10-07-Opinia24.html) | Opinia24 | 11 | 10–12 | 10–13 | 9–13 | 9–13 |
 | [6–7 October 2026](2026-10-07-InstytutBadańPollster.html) | Instytut Badań Pollster <br> SE.pl |  |  |  |  |  |
 | [2–4 October 2026](2026-10-04-UnitedSurveys.html) | United Surveys <br> WP.pl |  |  |  |  |  |
@@ -467,7 +483,7 @@ Last result: **0** seats (General Election of 9 June 2024)
 | [1–3 September 2025](2025-09-03-Opinia24.html) | Opinia24 |  |  |  |  |  |
 | [28 August–1 September 2025](2025-09-01-UnitedSurveys.html) | United Surveys <br> WP.pl |  |  |  |  |  |
 | [30 August–1 September 2025](2025-09-01-InstytutBadańPollster.html) | Instytut Badań Pollster <br> SE.pl |  |  |  |  |  |
-| [29–30 August 2025](2025-08-30-IBRiS.html) | IBRiS <br> Onet |  |  |  |  |  |
+| [29–30 August 2025](2025-08-30-IBRiS.html) | IBRiS <br> Rzeczpospolita |  |  |  |  |  |
 | [22–25 August 2025](2025-08-25-ResearchPartner.html) | Research Partner |  |  |  |  |  |
 | [13–16 August 2025](2025-08-16-UnitedSurveys.html) | United Surveys <br> SE.pl |  |  |  |  |  |
 | [6–13 August 2025](2025-08-13-OGB.html) | OGB |  |  |  |  |  |
@@ -500,7 +516,7 @@ Last result: **0** seats (General Election of 9 June 2024)
 | [12–13 May 2025](2025-05-13-IBRiS.html) | IBRiS <br> Onet |  |  |  |  |  |
 | [7–8 May 2025](2025-05-08-InstytutBadańPollster.html) | Instytut Badań Pollster <br> SE.pl |  |  |  |  |  |
 | [7 May 2025](2025-05-07-UnitedSurveys.html) | United Surveys <br> WP.pl |  |  |  |  |  |
-| [6–7 May 2025](2025-05-07-Opinia24.html) | Opinia24 <br> Fakty TVN and TVN24 |  |  |  |  |  |
+| [5–7 May 2025](2025-05-07-Opinia24.html) | Opinia24 <br> Newsweek |  |  |  |  |  |
 | [1–30 April 2025](2025-04-30-Opinia24.html) | Opinia24 <br> Fakty TVN and TVN24 |  |  |  |  |  |
 | [28–29 April 2025](2025-04-29-UnitedSurveys.html) | United Surveys <br> WP.pl |  |  |  |  |  |
 | [28–29 April 2025](2025-04-29-InstytutBadańPollster.html) | Instytut Badań Pollster <br> SE.pl |  |  |  |  |  |
@@ -604,19 +620,18 @@ The following table shows the probability mass function per seat for the [poll a
 | 5 | 0% | 100% |  |
 | 6 | 0% | 100% |  |
 | 7 | 0% | 100% |  |
-| 8 | 0.1% | 100% |  |
-| 9 | 2% | 99.9% |  |
-| 10 | 11% | 98% |  |
-| 11 | 18% | 86% |  |
-| 12 | 6% | 69% |  |
-| 13 | 14% | 63% | Median |
-| 14 | 14% | 49% |  |
-| 15 | 12% | 35% |  |
-| 16 | 10% | 22% |  |
-| 17 | 10% | 12% |  |
+| 8 | 0.7% | 100% |  |
+| 9 | 3% | 99.3% |  |
+| 10 | 12% | 96% |  |
+| 11 | 9% | 84% |  |
+| 12 | 5% | 75% |  |
+| 13 | 9% | 70% |  |
+| 14 | 17% | 62% | Median |
+| 15 | 18% | 45% |  |
+| 16 | 16% | 27% |  |
+| 17 | 9% | 12% |  |
 | 18 | 2% | 2% |  |
-| 19 | 0.4% | 0.4% |  |
-| 20 | 0.1% | 0.1% |  |
-| 21 | 0% | 0% |  |
+| 19 | 0.3% | 0.3% |  |
+| 20 | 0% | 0% |  |
 
 

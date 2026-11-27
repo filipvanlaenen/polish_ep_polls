@@ -325,7 +325,7 @@ Last result: **0** seats (General Election of 9 June 2024)
 | [26 October–5 November 2026](2026-11-05-OGB.html) | OGB | 5 | 5–6 | 5–6 | 4–6 | 4–6 |
 | [2–4 November 2026](2026-11-04-Opinia24.html) | Opinia24 | 4 | 4–5 | 4–5 | 4–6 | 3–6 |
 | [2 November 2026](2026-11-02-UnitedSurveys.html) | United Surveys <br> WP.pl |  |  |  |  |  |
-| [26–27 October 2026](2026-10-27-InstytutBadańPollster.html) | Instytut Badań Pollster <br> SE.pl | 5 | 4–5 | 4–6 | 3–6 | 3–6 |
+| [26–27 October 2026](2026-10-27-InstytutBadańPollster.html) | Instytut Badań Pollster <br> SE.pl | 5 | 4–5 | 4–5 | 4–6 | 3–6 |
 | [21–22 October 2026](2026-10-22-Ipsos.html) | Ipsos <br> TVP Info | 5 | 4–6 | 4–6 | 4–6 | 3–7 |
 | [19–21 October 2026](2026-10-21-InstytutBadańPollster.html) | Instytut Badań Pollster | 5 | 4–5 | 4–5 | 3–5 | 3–6 |
 | [18–19 October 2026](2026-10-19-SocialChanges.html) | Social Changes <br> wPolityce.pl and wPolsce24 | 4 | 3–5 | 3–5 | 3–5 | 3–5 |

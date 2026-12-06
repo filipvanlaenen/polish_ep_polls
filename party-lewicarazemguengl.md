@@ -10,7 +10,8 @@ Last result: **0.0%** (General Election of 9 June 2024)
 
 | Period     | Polling firm/Commissioner(s) | Median | 80% Confidence Interval | 90% Confidence Interval | 95% Confidence Interval | 99% Confidence Interval |
 |:----------:|:----------------:|:-----------:|:-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:|
-| N/A | [Poll Average](average.html) | 4.3% | 3.1–5.7% | 2.8–6.2% | 2.7–6.6% | 2.4–7.3% |
+| N/A | [Poll Average](average.html) | 4.1% | 2.9–5.8% | 2.8–6.2% | 2.6–6.6% | 2.3–7.4% |
+| [27–29 November 2026](2026-11-29-IBRiS.html) | IBRiS <br> Onet | 3.5% | 2.8–4.3% | 2.7–4.6% | 2.5–4.8% | 2.2–5.2% |
 | [18–19 November 2026](2026-11-19-InstytutBadańPollster.html) | Instytut Badań Pollster <br> SE.pl | 4.2% | 3.5–5.2% | 3.3–5.4% | 3.1–5.7% | 2.8–6.1% |
 | [13–16 November 2026](2026-11-16-ResearchPartner.html) | Research Partner <br> Ariadna Research Panel | 4.5% | 3.7–5.5% | 3.5–5.7% | 3.3–6.0% | 3.0–6.5% |
 | [6–10 November 2026](2026-11-10-SocialChanges.html) | Social Changes <br> wPolityce.pl and wPolsce24 | 4.7% | 3.9–5.6% | 3.7–5.9% | 3.6–6.1% | 3.2–6.6% |
@@ -80,7 +81,7 @@ Last result: **0.0%** (General Election of 9 June 2024)
 | [4–6 May 2026](2026-05-06-Opinia24.html) | Opinia24 | 2.0% | N/A | N/A | N/A | N/A |
 | [27–30 April 2026](2026-04-30-Opinia24.html) | Opinia24 <br> Gazeta Wyborcza | 3.8% | N/A | N/A | N/A | N/A |
 | [1–29 April 2026](2026-04-29-IBRiS.html) | IBRiS <br> Rz | 4.3% | N/A | N/A | N/A | N/A |
-| [17–27 April 2026](2026-04-27-OGB.html) | OGB | 3.4% | N/A | N/A | N/A | N/A |
+| [17–27 April 2026](2026-04-27-OGB.html) | OGB | 3.3% | N/A | N/A | N/A | N/A |
 | [24–26 April 2026](2026-04-26-UnitedSurveys.html) | United Surveys <br> WP.pl | 4.1% | N/A | N/A | N/A | N/A |
 | [24–25 April 2026](2026-04-25-IBRiS.html) | IBRiS <br> Rz | 4.3% | N/A | N/A | N/A | N/A |
 | [21–22 April 2026](2026-04-22-InstytutBadańPollster.html) | Instytut Badań Pollster <br> SE.pl | 5.8% | N/A | N/A | N/A | N/A |
@@ -291,12 +292,12 @@ The following table shows the probability mass function per percentage block of 
 |:-----------------:|:-----------:|:-----------:|:-------------:|
 | 0.0–0.5% | 0% | 100% | Last Result |
 | 0.5–1.5% | 0% | 100% |  |
-| 1.5–2.5% | 1.4% | 100% |  |
-| 2.5–3.5% | 22% | 98.6% |  |
-| 3.5–4.5% | 37% | 77% | Median |
-| 4.5–5.5% | 27% | 40% |  |
-| 5.5–6.5% | 10% | 12% |  |
-| 6.5–7.5% | 2% | 3% |  |
+| 1.5–2.5% | 2% | 100% |  |
+| 2.5–3.5% | 28% | 98% |  |
+| 3.5–4.5% | 34% | 70% | Median |
+| 4.5–5.5% | 23% | 36% |  |
+| 5.5–6.5% | 10% | 13% |  |
+| 6.5–7.5% | 3% | 3% |  |
 | 7.5–8.5% | 0.3% | 0.3% |  |
 | 8.5–9.5% | 0% | 0% |  |
 
@@ -310,6 +311,7 @@ Last result: **0** seats (General Election of 9 June 2024)
 | Period     | Polling firm/Commissioner(s) | Median | 80% Confidence Interval | 90% Confidence Interval | 95% Confidence Interval | 99% Confidence Interval |
 |:----------:|:----------------:|:------:|:-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:|
 | N/A | [Poll Average](average.html) | 0 | 0–3 | 0–3 | 0–4 | 0–4 |
+| [27–29 November 2026](2026-11-29-IBRiS.html) | IBRiS <br> Onet | 0 | 0 | 0 | 0 | 0 |
 | [18–19 November 2026](2026-11-19-InstytutBadańPollster.html) | Instytut Badań Pollster <br> SE.pl | 0 | 0–3 | 0–3 | 0–3 | 0–3 |
 | [13–16 November 2026](2026-11-16-ResearchPartner.html) | Research Partner <br> Ariadna Research Panel | 0 | 0–3 | 0–3 | 0–3 | 0–3 |
 | [6–10 November 2026](2026-11-10-SocialChanges.html) | Social Changes <br> wPolityce.pl and wPolsce24 | 0 | 0–3 | 0–3 | 0–3 | 0–4 |

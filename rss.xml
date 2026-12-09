@@ -8,26 +8,26 @@
     <title>All Registered Polls for the European Parliament</title>
     <link>https://filipvanlaenen.github.io/polish_ep_polls</link>
     <description>All Registered Polls for the European Parliament</description>
-    <pubDate>Tue, 08 Dec 2026 22:41:52 +0100</pubDate>
+    <pubDate>Wed, 09 Dec 2026 19:38:57 +0100</pubDate>
     <item>
       <title>Opinion Poll by Social Changes for wPolsce24, 27–30 November 2026 – Seat Projections for the Parties</title>
       <link>https://filipvanlaenen.github.io/polish_ep_polls/2026-11-30-SocialChanges.html#seats</link>
-      <description>&lt;ul&gt;&lt;li&gt;Partia Zieloni (Greens/EFA): 0 seats&lt;/li&gt;&lt;li&gt;Nowa Lewica (S&amp;amp;D): 3–6 seats&lt;/li&gt;&lt;li&gt;Inicjatywa Polska (EPP): 0 seats&lt;/li&gt;&lt;li&gt;Polska 2050 (RE): 0 seats&lt;/li&gt;&lt;li&gt;Rozwój Plus (ECR): 0–3 seats&lt;/li&gt;&lt;li&gt;Koalicja Obywatelska (EPP): 18–22 seats&lt;/li&gt;&lt;li&gt;Polskie Stronnictwo Ludowe (EPP): 0 seats&lt;/li&gt;&lt;li&gt;Lewica Razem (GUE/NGL): 0–3 seats&lt;/li&gt;&lt;li&gt;Nowa Nadzieja (ESN): 3–5 seats&lt;/li&gt;&lt;li&gt;Ruch Narodowy (PfE): 2–3 seats&lt;/li&gt;&lt;li&gt;Konfederacja Korony Polskiej (NI): 4–6 seats&lt;/li&gt;&lt;li&gt;Zjednoczona Prawica (ECR): 15–17 seats&lt;/li&gt;&lt;/ul&gt;</description>
+      <description>&lt;ul&gt;&lt;li&gt;Partia Zieloni (Greens/EFA): 0 seats&lt;/li&gt;&lt;li&gt;Nowa Lewica (S&amp;amp;D): 3–6 seats&lt;/li&gt;&lt;li&gt;Inicjatywa Polska (EPP): 0 seats&lt;/li&gt;&lt;li&gt;Polska 2050 (RE): 0 seats&lt;/li&gt;&lt;li&gt;Rozwój Plus (ECR): 0–3 seats&lt;/li&gt;&lt;li&gt;Koalicja Obywatelska (EPP): 17–22 seats&lt;/li&gt;&lt;li&gt;Polskie Stronnictwo Ludowe (EPP): 0 seats&lt;/li&gt;&lt;li&gt;Lewica Razem (GUE/NGL): 0–3 seats&lt;/li&gt;&lt;li&gt;Nowa Nadzieja (ESN): 3–5 seats&lt;/li&gt;&lt;li&gt;Ruch Narodowy (PfE): 2–3 seats&lt;/li&gt;&lt;li&gt;Konfederacja Korony Polskiej (NI): 3–5 seats&lt;/li&gt;&lt;li&gt;Zjednoczona Prawica (ECR): 14–18 seats&lt;/li&gt;&lt;/ul&gt;</description>
       <enclosure url="https://filipvanlaenen.github.io/polish_ep_polls/2026-11-30-SocialChanges-seats.png"
-        length="279057"
+        length="292959"
         type="image/png"/>
-      <pubDate>Tue, 08 Dec 2026 22:41:52 +0100</pubDate>
-      <dc:date>2026-12-08T22:41:52.496006+01:00</dc:date>
+      <pubDate>Wed, 09 Dec 2026 19:38:57 +0100</pubDate>
+      <dc:date>2026-12-09T19:38:57.978164+01:00</dc:date>
     </item>
     <item>
       <title>Opinion Poll by Social Changes for wPolsce24, 27–30 November 2026 – Seat Projections for a Selection of Coalitions</title>
       <link>https://filipvanlaenen.github.io/polish_ep_polls/2026-11-30-SocialChanges.html#coalitions</link>
       <description>TBD</description>
       <enclosure url="https://filipvanlaenen.github.io/polish_ep_polls/2026-11-30-SocialChanges-coalitions-seats.png"
-        length="198241"
+        length="206539"
         type="image/png"/>
-      <pubDate>Tue, 08 Dec 2026 22:41:52 +0100</pubDate>
-      <dc:date>2026-12-08T22:41:52.496006+01:00</dc:date>
+      <pubDate>Wed, 09 Dec 2026 19:38:57 +0100</pubDate>
+      <dc:date>2026-12-09T19:38:57.978164+01:00</dc:date>
     </item>
     <item>
       <title>Opinion Poll by Social Changes for wPolsce24, 27–30 November 2026 – Voting Intentions</title>
@@ -36,8 +36,8 @@
       <enclosure url="https://filipvanlaenen.github.io/polish_ep_polls/2026-11-30-SocialChanges.png"
         length="355642"
         type="image/png"/>
-      <pubDate>Tue, 08 Dec 2026 22:41:52 +0100</pubDate>
-      <dc:date>2026-12-08T22:41:52.496006+01:00</dc:date>
+      <pubDate>Wed, 09 Dec 2026 19:38:57 +0100</pubDate>
+      <dc:date>2026-12-09T19:38:57.978164+01:00</dc:date>
     </item>
     <item>
       <title>Opinion Poll by IBRiS for Onet, 27–29 November 2026 – Seat Projections for the Parties</title>
@@ -1089,6 +1089,6 @@
       <pubDate>Sat, 05 Sep 2026 21:59:54 +0200</pubDate>
       <dc:date>2026-09-05T21:59:54.796316+02:00</dc:date>
     </item>
-    <dc:date>2026-12-08T22:41:52.496006+01:00</dc:date>
+    <dc:date>2026-12-09T19:38:57.978164+01:00</dc:date>
   </channel>
 </rss>

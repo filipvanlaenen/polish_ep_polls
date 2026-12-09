@@ -594,10 +594,10 @@ The following table shows the probability mass function per seat for the [poll a
 
 | Number of Seats | Probability | Accumulated | Special Marks |
 |:---------------:|:-----------:|:-----------:|:-------------:|
-| 0 | 79% | 100% | Last Result, Median |
-| 1 | 0% | 21% |  |
-| 2 | 0.2% | 21% |  |
-| 3 | 17% | 21% |  |
+| 0 | 80% | 100% | Last Result, Median |
+| 1 | 0% | 20% |  |
+| 2 | 0.2% | 20% |  |
+| 3 | 17% | 20% |  |
 | 4 | 3% | 3% |  |
 | 5 | 0.3% | 0.3% |  |
 | 6 | 0% | 0% |  |

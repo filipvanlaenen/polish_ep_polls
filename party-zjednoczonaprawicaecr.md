@@ -333,8 +333,8 @@ Last result: **0** seats (General Election of 9 June 2024)
 
 | Period     | Polling firm/Commissioner(s) | Median | 80% Confidence Interval | 90% Confidence Interval | 95% Confidence Interval | 99% Confidence Interval |
 |:----------:|:----------------:|:------:|:-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:|
-| N/A | [Poll Average](average.html) | 14 | 10–16 | 10–16 | 9–17 | 8–18 |
-| [27–30 November 2026](2026-11-30-SocialChanges.html) | Social Changes <br> wPolsce24 | 16 | 16–17 | 15–17 | 15–17 | 13–18 |
+| N/A | [Poll Average](average.html) | 14 | 10–16 | 10–17 | 9–17 | 8–18 |
+| [27–30 November 2026](2026-11-30-SocialChanges.html) | Social Changes <br> wPolsce24 | 16 | 15–17 | 15–17 | 14–18 | 13–19 |
 | [27–29 November 2026](2026-11-29-IBRiS.html) | IBRiS <br> Onet | 10 | 10–11 | 10–12 | 9–12 | 9–12 |
 | [18–19 November 2026](2026-11-19-InstytutBadańPollster.html) | Instytut Badań Pollster <br> SE.pl | 14 | 13–16 | 13–16 | 13–16 | 12–17 |
 | [13–16 November 2026](2026-11-16-ResearchPartner.html) | Research Partner <br> Ariadna Research Panel | 15 | 15–17 | 15–17 | 14–18 | 13–18 |
@@ -631,10 +631,10 @@ The following table shows the probability mass function per seat for the [poll a
 | 12 | 6% | 72% |  |
 | 13 | 10% | 66% |  |
 | 14 | 19% | 56% | Median |
-| 15 | 16% | 38% |  |
-| 16 | 18% | 22% |  |
-| 17 | 3% | 4% |  |
-| 18 | 0.9% | 1.0% |  |
+| 15 | 16% | 37% |  |
+| 16 | 15% | 21% |  |
+| 17 | 5% | 6% |  |
+| 18 | 1.0% | 1.1% |  |
 | 19 | 0.1% | 0.1% |  |
 | 20 | 0% | 0% |  |
 

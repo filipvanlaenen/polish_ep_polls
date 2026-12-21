@@ -10,9 +10,12 @@ Last result: **0.0%** (General Election of 9 June 2024)
 
 | Period     | Polling firm/Commissioner(s) | Median | 80% Confidence Interval | 90% Confidence Interval | 95% Confidence Interval | 99% Confidence Interval |
 |:----------:|:----------------:|:-----------:|:-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:|
-| N/A | [Poll Average](average.html) | 8.3% | 6.3–10.4% | 5.9–11.0% | 5.5–11.4% | 5.0–12.2% |
+| N/A | [Poll Average](average.html) | 7.9% | 6.2–10.4% | 5.8–11.0% | 5.5–11.4% | 5.0–12.2% |
+| [4–6 December 2026](2026-12-06-UnitesSurveys.html) | Unites Surveys <br> WP.pl | 8.3% | 7.2–9.5% | 6.9–9.9% | 6.7–10.2% | 6.2–10.9% |
+| [23 November–4 December 2026](2026-12-04-OGB.html) | OGB | 7.0% | 6.3–7.8% | 6.1–8.0% | 6.0–8.2% | 5.6–8.6% |
 | [27–30 November 2026](2026-11-30-SocialChanges.html) | Social Changes <br> wPolsce24 | 7.8% | 6.9–9.0% | 6.6–9.3% | 6.4–9.6% | 5.9–10.1% |
 | [27–29 November 2026](2026-11-29-IBRiS.html) | IBRiS <br> Onet | 9.8% | 8.7–11.1% | 8.4–11.5% | 8.1–11.8% | 7.6–12.5% |
+| [20–22 November 2026](2026-11-22-UnitesSurveys.html) | Unites Surveys <br> WP.pl | 10.7% | 9.5–12.1% | 9.2–12.5% | 8.9–12.9% | 8.3–13.6% |
 | [18–19 November 2026](2026-11-19-InstytutBadańPollster.html) | Instytut Badań Pollster <br> SE.pl | 6.2% | 5.3–7.3% | 5.1–7.6% | 4.9–7.8% | 4.5–8.4% |
 | [13–16 November 2026](2026-11-16-ResearchPartner.html) | Research Partner <br> Ariadna Research Panel | 7.2% | 6.2–8.4% | 6.0–8.8% | 5.7–9.1% | 5.3–9.7% |
 | [6–10 November 2026](2026-11-10-SocialChanges.html) | Social Changes <br> wPolityce.pl and wPolsce24 | 9.4% | 8.4–10.6% | 8.1–11.0% | 7.8–11.3% | 7.3–11.9% |
@@ -297,11 +300,11 @@ The following table shows the probability mass function per percentage block of 
 | 2.5–3.5% | 0% | 100% |  |
 | 3.5–4.5% | 0.1% | 100% |  |
 | 4.5–5.5% | 3% | 99.9% |  |
-| 5.5–6.5% | 10% | 97% |  |
-| 6.5–7.5% | 18% | 87% |  |
-| 7.5–8.5% | 24% | 69% | Median |
-| 8.5–9.5% | 22% | 45% |  |
-| 9.5–10.5% | 14% | 22% |  |
+| 5.5–6.5% | 13% | 97% |  |
+| 6.5–7.5% | 26% | 84% |  |
+| 7.5–8.5% | 22% | 58% | Median |
+| 8.5–9.5% | 16% | 37% |  |
+| 9.5–10.5% | 13% | 21% |  |
 | 10.5–11.5% | 7% | 9% |  |
 | 11.5–12.5% | 2% | 2% |  |
 | 12.5–13.5% | 0.2% | 0.3% |  |
@@ -316,9 +319,12 @@ Last result: **0** seats (General Election of 9 June 2024)
 
 | Period     | Polling firm/Commissioner(s) | Median | 80% Confidence Interval | 90% Confidence Interval | 95% Confidence Interval | 99% Confidence Interval |
 |:----------:|:----------------:|:------:|:-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:|
-| N/A | [Poll Average](average.html) | 5 | 3–6 | 3–6 | 3–6 | 0–7 |
+| N/A | [Poll Average](average.html) | 4 | 3–6 | 3–6 | 3–6 | 0–7 |
+| [4–6 December 2026](2026-12-06-UnitesSurveys.html) | Unites Surveys <br> WP.pl | 4 | 4–5 | 4–5 | 4–5 | 3–6 |
+| [23 November–4 December 2026](2026-12-04-OGB.html) | OGB | 4 | 4 | 3–4 | 3–4 | 3–5 |
 | [27–30 November 2026](2026-11-30-SocialChanges.html) | Social Changes <br> wPolsce24 | 4 | 4–5 | 4–5 | 3–5 | 3–6 |
 | [27–29 November 2026](2026-11-29-IBRiS.html) | IBRiS <br> Onet | 5 | 5–6 | 5–6 | 4–6 | 4–7 |
+| [20–22 November 2026](2026-11-22-UnitesSurveys.html) | Unites Surveys <br> WP.pl | 6 | 5–7 | 5–7 | 5–7 | 5–8 |
 | [18–19 November 2026](2026-11-19-InstytutBadańPollster.html) | Instytut Badań Pollster <br> SE.pl | 3 | 0–4 | 0–4 | 0–5 | 0–5 |
 | [13–16 November 2026](2026-11-16-ResearchPartner.html) | Research Partner <br> Ariadna Research Panel | 4 | 4–5 | 3–5 | 3–6 | 3–6 |
 | [6–10 November 2026](2026-11-10-SocialChanges.html) | Social Changes <br> wPolityce.pl and wPolsce24 | 6 | 5–6 | 4–7 | 4–7 | 4–7 |
@@ -602,10 +608,10 @@ The following table shows the probability mass function per seat for the [poll a
 | 0 | 2% | 100% | Last Result |
 | 1 | 0% | 98% |  |
 | 2 | 0% | 98% |  |
-| 3 | 9% | 98% |  |
-| 4 | 35% | 89% |  |
-| 5 | 36% | 54% | Median |
-| 6 | 18% | 18% |  |
+| 3 | 10% | 98% |  |
+| 4 | 52% | 88% | Median |
+| 5 | 21% | 37% |  |
+| 6 | 16% | 16% |  |
 | 7 | 0.5% | 0.5% |  |
 | 8 | 0% | 0% |  |
 

@@ -40,7 +40,7 @@ Last result: **0.0%** (General Election of 9 June 2024)
 | [5–7 October 2026](2026-10-07-Opinia24.html) | Opinia24 | 5.7% | 4.8–6.8% | 4.6–7.1% | 4.4–7.4% | 4.0–8.0% |
 | [6–7 October 2026](2026-10-07-InstytutBadańPollster.html) | Instytut Badań Pollster <br> SE.pl | 5.3% | N/A | N/A | N/A | N/A |
 | [2–4 October 2026](2026-10-04-UnitedSurveys.html) | United Surveys <br> WP.pl | 6.1% | N/A | N/A | N/A | N/A |
-| [28–30 September 2026](2026-09-30-SWResearch.html) | SW Research <br> Instytut Sobieskiego and Klub Jagielloński | 6.0% | N/A | N/A | N/A | N/A |
+| [28–30 September 2026](2026-09-30-SWResearch.html) | SW Research <br> Instytut Sobieskiego and Klub Jagielloński | 6.0% | 5.1–7.1% | 4.9–7.4% | 4.7–7.6% | 4.3–8.2% |
 | [18–22 September 2026](2026-09-22-SocialChanges.html) | Social Changes <br> wPolityce.pl | 3.5% | 2.9–4.3% | 2.7–4.5% | 2.5–4.7% | 2.3–5.2% |
 | [18–22 September 2026](2026-09-22-OGB.html) | OGB | 5.1% | 4.3–6.1% | 4.1–6.4% | 3.9–6.6% | 3.6–7.2% |
 | [21–22 September 2026](2026-09-22-InstytutBadańPollster.html) | Instytut Badań Pollster <br> SE.pl | 5.2% | 4.5–6.2% | 4.2–6.5% | 4.0–6.8% | 3.7–7.3% |
@@ -351,7 +351,7 @@ Last result: **0** seats (General Election of 9 June 2024)
 | [5–7 October 2026](2026-10-07-Opinia24.html) | Opinia24 | 3 | 0–4 | 0–4 | 0–4 | 0–4 |
 | [6–7 October 2026](2026-10-07-InstytutBadańPollster.html) | Instytut Badań Pollster <br> SE.pl |  |  |  |  |  |
 | [2–4 October 2026](2026-10-04-UnitedSurveys.html) | United Surveys <br> WP.pl |  |  |  |  |  |
-| [28–30 September 2026](2026-09-30-SWResearch.html) | SW Research <br> Instytut Sobieskiego and Klub Jagielloński |  |  |  |  |  |
+| [28–30 September 2026](2026-09-30-SWResearch.html) | SW Research <br> Instytut Sobieskiego and Klub Jagielloński | 3 | 3–4 | 0–4 | 0–4 | 0–4 |
 | [18–22 September 2026](2026-09-22-SocialChanges.html) | Social Changes <br> wPolityce.pl | 0 | 0 | 0 | 0 | 0–2 |
 | [18–22 September 2026](2026-09-22-OGB.html) | OGB | 0 | 0–2 | 0–3 | 0–3 | 0–4 |
 | [21–22 September 2026](2026-09-22-InstytutBadańPollster.html) | Instytut Badań Pollster <br> SE.pl | 3 | 0–3 | 0–3 | 0–4 | 0–4 |

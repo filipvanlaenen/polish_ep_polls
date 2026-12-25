@@ -40,7 +40,7 @@ Last result: **0.0%** (General Election of 9 June 2024)
 | [5–7 October 2026](2026-10-07-Opinia24.html) | Opinia24 | 34.3% | 32.3–36.3% | 31.7–36.9% | 31.3–37.4% | 30.3–38.4% |
 | [6–7 October 2026](2026-10-07-InstytutBadańPollster.html) | Instytut Badań Pollster <br> SE.pl | 32.1% | N/A | N/A | N/A | N/A |
 | [2–4 October 2026](2026-10-04-UnitedSurveys.html) | United Surveys <br> WP.pl | 31.4% | N/A | N/A | N/A | N/A |
-| [28–30 September 2026](2026-09-30-SWResearch.html) | SW Research <br> Instytut Sobieskiego and Klub Jagielloński | 32.3% | N/A | N/A | N/A | N/A |
+| [28–30 September 2026](2026-09-30-SWResearch.html) | SW Research <br> Instytut Sobieskiego and Klub Jagielloński | 32.3% | 30.5–34.3% | 29.9–34.8% | 29.5–35.3% | 28.6–36.2% |
 | [18–22 September 2026](2026-09-22-SocialChanges.html) | Social Changes <br> wPolityce.pl | 29.7% | 28.0–31.5% | 27.5–32.0% | 27.0–32.5% | 26.2–33.3% |
 | [18–22 September 2026](2026-09-22-OGB.html) | OGB | 35.0% | 33.1–37.0% | 32.6–37.5% | 32.1–38.0% | 31.2–39.0% |
 | [21–22 September 2026](2026-09-22-InstytutBadańPollster.html) | Instytut Badań Pollster <br> SE.pl | 30.9% | 29.1–32.8% | 28.6–33.3% | 28.2–33.8% | 27.3–34.7% |
@@ -383,7 +383,7 @@ Last result: **0** seats (General Election of 9 June 2024)
 | [5–7 October 2026](2026-10-07-Opinia24.html) | Opinia24 | 22 | 21–23 | 20–24 | 20–24 | 19–24 |
 | [6–7 October 2026](2026-10-07-InstytutBadańPollster.html) | Instytut Badań Pollster <br> SE.pl |  |  |  |  |  |
 | [2–4 October 2026](2026-10-04-UnitedSurveys.html) | United Surveys <br> WP.pl |  |  |  |  |  |
-| [28–30 September 2026](2026-09-30-SWResearch.html) | SW Research <br> Instytut Sobieskiego and Klub Jagielloński |  |  |  |  |  |
+| [28–30 September 2026](2026-09-30-SWResearch.html) | SW Research <br> Instytut Sobieskiego and Klub Jagielloński | 19 | 18–21 | 18–21 | 17–21 | 17–22 |
 | [18–22 September 2026](2026-09-22-SocialChanges.html) | Social Changes <br> wPolityce.pl | 19 | 17–21 | 17–21 | 17–22 | 17–22 |
 | [18–22 September 2026](2026-09-22-OGB.html) | OGB | 21 | 21–22 | 21–23 | 21–23 | 20–25 |
 | [21–22 September 2026](2026-09-22-InstytutBadańPollster.html) | Instytut Badań Pollster <br> SE.pl | 19 | 18–20 | 18–21 | 17–21 | 17–22 |

@@ -40,7 +40,7 @@ Last result: **0.0%** (General Election of 9 June 2024)
 | [5–7 October 2026](2026-10-07-Opinia24.html) | Opinia24 | 8.2% | 7.1–9.5% | 6.8–9.8% | 6.6–10.1% | 6.1–10.8% |
 | [6–7 October 2026](2026-10-07-InstytutBadańPollster.html) | Instytut Badań Pollster <br> SE.pl | 7.4% | N/A | N/A | N/A | N/A |
 | [2–4 October 2026](2026-10-04-UnitedSurveys.html) | United Surveys <br> WP.pl | 9.6% | N/A | N/A | N/A | N/A |
-| [28–30 September 2026](2026-09-30-SWResearch.html) | SW Research <br> Instytut Sobieskiego and Klub Jagielloński | 10.2% | N/A | N/A | N/A | N/A |
+| [28–30 September 2026](2026-09-30-SWResearch.html) | SW Research <br> Instytut Sobieskiego and Klub Jagielloński | 10.2% | 9.0–11.5% | 8.7–11.9% | 8.5–12.2% | 7.9–12.9% |
 | [18–22 September 2026](2026-09-22-SocialChanges.html) | Social Changes <br> wPolityce.pl | 6.7% | 5.8–7.7% | 5.5–8.0% | 5.3–8.3% | 4.9–8.9% |
 | [18–22 September 2026](2026-09-22-OGB.html) | OGB | 9.4% | 8.3–10.7% | 8.0–11.1% | 7.7–11.4% | 7.2–12.0% |
 | [21–22 September 2026](2026-09-22-InstytutBadańPollster.html) | Instytut Badań Pollster <br> SE.pl | 7.3% | 6.3–8.4% | 6.1–8.8% | 5.9–9.1% | 5.4–9.6% |
@@ -355,7 +355,7 @@ Last result: **0** seats (General Election of 9 June 2024)
 | [5–7 October 2026](2026-10-07-Opinia24.html) | Opinia24 | 4 | 4–6 | 4–6 | 4–6 | 3–6 |
 | [6–7 October 2026](2026-10-07-InstytutBadańPollster.html) | Instytut Badań Pollster <br> SE.pl |  |  |  |  |  |
 | [2–4 October 2026](2026-10-04-UnitedSurveys.html) | United Surveys <br> WP.pl |  |  |  |  |  |
-| [28–30 September 2026](2026-09-30-SWResearch.html) | SW Research <br> Instytut Sobieskiego and Klub Jagielloński |  |  |  |  |  |
+| [28–30 September 2026](2026-09-30-SWResearch.html) | SW Research <br> Instytut Sobieskiego and Klub Jagielloński | 5 | 5–6 | 5–6 | 4–7 | 4–7 |
 | [18–22 September 2026](2026-09-22-SocialChanges.html) | Social Changes <br> wPolityce.pl | 4 | 3–4 | 3–4 | 3–4 | 0–5 |
 | [18–22 September 2026](2026-09-22-OGB.html) | OGB | 6 | 5–6 | 5–6 | 5–6 | 4–6 |
 | [21–22 September 2026](2026-09-22-InstytutBadańPollster.html) | Instytut Badań Pollster <br> SE.pl | 4 | 4 | 3–5 | 3–5 | 3–5 |

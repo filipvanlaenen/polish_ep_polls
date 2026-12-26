@@ -355,7 +355,7 @@ Last result: **0** seats (General Election of 9 June 2024)
 | [5–7 October 2026](2026-10-07-Opinia24.html) | Opinia24 | 4 | 4–6 | 4–6 | 4–6 | 3–6 |
 | [6–7 October 2026](2026-10-07-InstytutBadańPollster.html) | Instytut Badań Pollster <br> SE.pl |  |  |  |  |  |
 | [2–4 October 2026](2026-10-04-UnitedSurveys.html) | United Surveys <br> WP.pl |  |  |  |  |  |
-| [28–30 September 2026](2026-09-30-SWResearch.html) | SW Research <br> Instytut Sobieskiego and Klub Jagielloński | 5 | 5–6 | 5–6 | 4–7 | 4–7 |
+| [28–30 September 2026](2026-09-30-SWResearch.html) | SW Research <br> Instytut Sobieskiego and Klub Jagielloński | 5 | 5–6 | 5–7 | 4–7 | 4–7 |
 | [18–22 September 2026](2026-09-22-SocialChanges.html) | Social Changes <br> wPolityce.pl | 4 | 3–4 | 3–4 | 3–4 | 0–5 |
 | [18–22 September 2026](2026-09-22-OGB.html) | OGB | 6 | 5–6 | 5–6 | 5–6 | 4–6 |
 | [21–22 September 2026](2026-09-22-InstytutBadańPollster.html) | Instytut Badań Pollster <br> SE.pl | 4 | 4 | 3–5 | 3–5 | 3–5 |

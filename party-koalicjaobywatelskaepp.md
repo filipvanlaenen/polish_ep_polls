@@ -363,7 +363,7 @@ Last result: **0** seats (General Election of 9 June 2024)
 | [23 November–4 December 2026](2026-12-04-OGB.html) | OGB | 24 | 23–25 | 23–25 | 23–26 | 22–27 |
 | [27–30 November 2026](2026-11-30-SocialChanges.html) | Social Changes <br> wPolsce24 | 20 | 18–21 | 18–22 | 17–22 | 16–22 |
 | [27–29 November 2026](2026-11-29-IBRiS.html) | IBRiS <br> Onet | 20 | 17–20 | 17–21 | 17–21 | 17–21 |
-| [20–22 November 2026](2026-11-22-UnitedSurveys.html) | United Surveys <br> WP.pl | 20 | 19–20 | 18–21 | 18–22 | 18–22 |
+| [20–22 November 2026](2026-11-22-UnitedSurveys.html) | United Surveys <br> WP.pl | 20 | 18–21 | 18–21 | 18–22 | 18–22 |
 | [18–19 November 2026](2026-11-19-InstytutBadańPollster.html) | Instytut Badań Pollster <br> SE.pl | 20 | 18–22 | 17–22 | 17–22 | 17–23 |
 | [13–16 November 2026](2026-11-16-ResearchPartner.html) | Research Partner <br> Ariadna Research Panel | 20 | 18–21 | 18–21 | 18–21 | 17–22 |
 | [6–10 November 2026](2026-11-10-SocialChanges.html) | Social Changes <br> wPolityce.pl and wPolsce24 | 19 | 18–20 | 17–20 | 17–21 | 16–22 |

@@ -352,7 +352,7 @@ Last result: **0** seats (General Election of 9 June 2024)
 | [23 November–4 December 2026](2026-12-04-OGB.html) | OGB | 14 | 13–15 | 13–15 | 13–15 | 13–16 |
 | [27–30 November 2026](2026-11-30-SocialChanges.html) | Social Changes <br> wPolsce24 | 16 | 15–17 | 15–17 | 14–18 | 13–19 |
 | [27–29 November 2026](2026-11-29-IBRiS.html) | IBRiS <br> Onet | 10 | 10–11 | 10–12 | 9–12 | 9–12 |
-| [20–22 November 2026](2026-11-22-UnitedSurveys.html) | United Surveys <br> WP.pl | 9 | 9–11 | 9–12 | 9–12 | 9–13 |
+| [20–22 November 2026](2026-11-22-UnitedSurveys.html) | United Surveys <br> WP.pl | 10 | 9–12 | 9–12 | 9–12 | 9–13 |
 | [18–19 November 2026](2026-11-19-InstytutBadańPollster.html) | Instytut Badań Pollster <br> SE.pl | 14 | 13–16 | 13–16 | 13–16 | 12–17 |
 | [13–16 November 2026](2026-11-16-ResearchPartner.html) | Research Partner <br> Ariadna Research Panel | 15 | 15–17 | 15–17 | 14–18 | 13–18 |
 | [6–10 November 2026](2026-11-10-SocialChanges.html) | Social Changes <br> wPolityce.pl and wPolsce24 | 16 | 15–17 | 15–17 | 14–18 | 14–18 |
@@ -372,7 +372,7 @@ Last result: **0** seats (General Election of 9 June 2024)
 | [5–7 October 2026](2026-10-07-Opinia24.html) | Opinia24 | 11 | 10–12 | 10–13 | 9–13 | 9–13 |
 | [6–7 October 2026](2026-10-07-InstytutBadańPollster.html) | Instytut Badań Pollster <br> SE.pl |  |  |  |  |  |
 | [2–4 October 2026](2026-10-04-UnitedSurveys.html) | United Surveys <br> WP.pl |  |  |  |  |  |
-| [28–30 September 2026](2026-09-30-SWResearch.html) | SW Research <br> Instytut Sobieskiego and Klub Jagielloński | 11 | 10–12 | 10–12 | 10–13 | 9–13 |
+| [28–30 September 2026](2026-09-30-SWResearch.html) | SW Research <br> Instytut Sobieskiego and Klub Jagielloński | 11 | 10–12 | 10–13 | 10–13 | 9–13 |
 | [18–22 September 2026](2026-09-22-SocialChanges.html) | Social Changes <br> wPolityce.pl | 14 | 14–16 | 13–17 | 13–17 | 12–17 |
 | [18–22 September 2026](2026-09-22-OGB.html) | OGB | 13 | 13 | 12–13 | 12–14 | 12–15 |
 | [21–22 September 2026](2026-09-22-InstytutBadańPollster.html) | Instytut Badań Pollster <br> SE.pl | 12 | 12–14 | 12–14 | 12–15 | 11–16 |
